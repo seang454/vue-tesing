@@ -1,5 +1,5 @@
 <script>
-import exercises from '../../../dist/exercises.json'
+import exercises from '../data/exercises.json'
 import ExerciseInstructions from './ExerciseInstructions.vue'
 import PhotoGallery from './PhotoGallery.vue'
 
